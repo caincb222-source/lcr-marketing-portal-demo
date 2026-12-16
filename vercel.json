@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/internal/fulfill",
+      "schedule": "0 12-23 * * *"
+    },
+    {
+      "path": "/api/internal/followups",
+      "schedule": "30 12 * * *"
+    },
+    {
+      "path": "/api/internal/drain",
+      "schedule": "0 14,17,20,23 * * *"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: Hourly fulfillment
+on:
+  schedule:
+    - cron: '0 12-23 * * 1-5'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: fulfill
+  cancel-in-progress: false
+jobs:
+  fulfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Call fulfillment route
+        env:
+          TOKEN: ${{ secrets.PORTAL_WORKER_TOKEN }}
+        run: |
+          code=$(curl -sS -o body.json -w '%{http_code}' -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            --max-time 320 \
+            https://www.lcrmarketingportal.com/api/internal/fulfill)
+          echo "HTTP $code"
+          cat body.json
+          test "$code" = "200"
+

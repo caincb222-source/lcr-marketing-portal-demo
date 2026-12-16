@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/*
+  Leslie Cain Realty brand tokens.
+  Primary red, black, white. Never gold — anywhere.
+*/
+@theme {
+  --color-lcr-red: #8a1717;
+  --color-lcr-red-dark: #6d1212;
+  --color-lcr-red-tint: #f7eeee;
+  --color-lcr-black: #000000;
+  --color-lcr-white: #ffffff;
+  --color-lcr-ink: #1a1a1a;
+  --color-lcr-muted: #6b6360;
+  --color-lcr-line: #e2dcda;
+  --color-lcr-paper: #faf8f7;
+
+  /* next/font/local already appends the Georgia/serif fallback chain. */
+  --font-display: var(--font-cinzel);
+  --font-body: var(--font-barlow), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-lcr-paper);
+  color: var(--color-lcr-ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+/* Keyboard focus stays visible everywhere — agents on phones use assistive tech too. */
+:focus-visible {
+  outline: 2px solid var(--color-lcr-red);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Thin rule used under section headings. */
+.lcr-rule::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin-top: 0.6rem;
+  background-color: var(--color-lcr-red);
+}

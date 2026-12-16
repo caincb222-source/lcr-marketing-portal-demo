@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" width="320" height="400" role="img" aria-label="New Listing flyer preview">
+  <rect width="320" height="400" fill="#FFFFFF"/>
+  <rect x="20" y="24" width="280" height="176" fill="#EDE8E6"/>
+  <path d="M20 200 L100 132 L162 178 L212 146 L300 200 Z" fill="#D8D0CD"/>
+  <circle cx="256" cy="76" r="17" fill="#D8D0CD"/>
+  <rect x="20" y="24" width="112" height="26" fill="#8A1717"/>
+  <text x="30" y="42" font-family="Georgia, serif" font-size="12" letter-spacing="2" fill="#FFFFFF">JUST LISTED</text>
+  <rect x="20" y="220" width="176" height="11" fill="#1A1A1A"/>
+  <rect x="20" y="240" width="104" height="8" fill="#C9C1BE"/>
+  <text x="20" y="284" font-family="Georgia, serif" font-size="22" fill="#8A1717">$000,000</text>
+  <rect x="20" y="304" width="60" height="6" fill="#D8D0CD"/>
+  <rect x="88" y="304" width="60" height="6" fill="#D8D0CD"/>
+  <rect x="156" y="304" width="60" height="6" fill="#D8D0CD"/>
+  <rect y="352" width="320" height="48" fill="#000000"/>
+  <circle cx="46" cy="376" r="15" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="74" y="366" width="86" height="7" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="74" y="380" width="62" height="5" fill="#FFFFFF" opacity="0.55"/>
+</svg>

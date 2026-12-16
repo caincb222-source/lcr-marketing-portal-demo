@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" width="320" height="400" role="img" aria-label="Land and Acreage flyer preview">
+  <rect width="320" height="400" fill="#FFFFFF"/>
+  <rect x="20" y="24" width="280" height="190" fill="#EDE8E6"/>
+  <rect x="20" y="182" width="280" height="32" fill="#D8D0CD"/>
+  <path d="M52 182 L52 168 M46 172 L52 162 L58 172 Z" fill="#C9C1BE"/>
+  <path d="M60 182 L74 146 L88 182 Z" fill="#C9C1BE"/>
+  <rect x="72" y="176" width="4" height="8" fill="#C9C1BE"/>
+  <path d="M92 182 L102 158 L112 182 Z" fill="#C9C1BE"/>
+  <path d="M226 182 L238 150 L250 182 Z" fill="#C9C1BE"/>
+  <rect x="236" y="176" width="4" height="8" fill="#C9C1BE"/>
+  <path d="M254 182 L263 162 L272 182 Z" fill="#C9C1BE"/>
+  <rect x="20" y="196" width="280" height="2" fill="#C9C1BE" opacity="0.7"/>
+  <rect x="20" y="98" width="280" height="44" fill="#8A1717"/>
+  <text x="160" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="10" fill="#FFFFFF">LAND</text>
+  <rect x="20" y="236" width="168" height="11" fill="#1A1A1A"/>
+  <rect x="20" y="256" width="100" height="8" fill="#C9C1BE"/>
+  <rect x="20" y="284" width="148" height="14" fill="#000000"/>
+  <text x="27" y="295" font-family="Helvetica, Arial, sans-serif" font-size="8" letter-spacing="1.5" fill="#FFFFFF">ACREAGE IN EAST TEXAS</text>
+  <rect x="20" y="316" width="60" height="6" fill="#D8D0CD"/>
+  <rect x="88" y="316" width="60" height="6" fill="#D8D0CD"/>
+  <rect y="352" width="320" height="48" fill="#8A1717"/>
+  <circle cx="46" cy="376" r="15" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="74" y="366" width="86" height="7" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="74" y="380" width="62" height="5" fill="#FFFFFF" opacity="0.55"/>
+</svg>

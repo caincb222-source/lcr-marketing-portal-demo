@@ -1,0 +1,43 @@
+{
+  "name": "lcr-marketing-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Leslie Cain Realty internal marketing-asset request portal",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "sheet:setup": "node scripts/setup-sheet.mjs",
+    "sheet:migrate": "node scripts/migrate-csv.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/great-vibes": "^5.3.0",
+    "@fontsource/playfair-display": "^5.3.0",
+    "@sparticuz/chromium": "149.0.0",
+    "@vercel/blob": "^2.8.0",
+    "google-auth-library": "^9.15.0",
+    "next": "^15.5.0",
+    "playwright-core": "1.61.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.6",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.18.0",
+    "eslint-config-next": "^15.5.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
