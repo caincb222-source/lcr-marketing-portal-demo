@@ -38,7 +38,7 @@ export type FlyerAgent = {
 };
 
 export type FlyerData = {
-  /** Street line, e.g. "9165 Stonecreek Dr". */
+  /** Street line, e.g. "123 Sample Oak Dr". */
   addr: string;
   /** "Tyler, TX 75703" */
   csz: string;
