@@ -39,6 +39,8 @@ export class SessionSecretMissingError extends Error {
 
 function secret(): string {
   const value = process.env.APPROVAL_SECRET ?? "";
+  // Portfolio demo signs nothing that matters, so it needs no real secret.
+  if (!value && process.env.LCR_DEMO === "1") return "public-portfolio-demo";
   if (!value) throw new SessionSecretMissingError();
   return value;
 }

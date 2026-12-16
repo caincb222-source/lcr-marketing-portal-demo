@@ -68,9 +68,8 @@ In late 2026 Coldwell Banker Apex acquired the brokerage's Lindale office, and t
 ```bash
 npm ci
 cp .env.example .env.local
-# then add these two lines to .env.local:
+# then add this line to .env.local:
 #   LCR_DEMO=1
-#   APPROVAL_SECRET=any-long-random-string
 npm run build && npm start
 ```
 
